@@ -56,7 +56,7 @@ Power BI imports the views from `queries.sql` (Part 9). The main fact view `v_sa
 ## Repository
 ```
 ├── queries.sql          # table setup, 8 analysis queries, views used by Power BI
-├── olist_excel_analysis.xlsx
+├── olist_excel_analysis.xlsx   # order-level data, COUNTIFS cross-check, pivot by state (download to open)
 ├── page1_overview.png   # dashboard screenshots
 ├── page2_delivery.png
 └── page3_state.png
