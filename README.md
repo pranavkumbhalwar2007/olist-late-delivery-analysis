@@ -22,7 +22,7 @@ Extend the delivery estimate by about 2-3 days in **RJ, BA and CE first** (large
 ## Dashboard
 | Overview | Delivery & Reviews | State Performance |
 |---|---|---|
-| ![Overview](images/page1_overview.png) | ![Delivery](images/page2_delivery.png) | ![State](images/page3_state.png) |
+| ![Overview](page1_overview.png) | ![Delivery](page2_delivery.png) | ![State](page3_state.png) |
 
 ## Method
 - **Late** = `DATEDIFF(delivered, estimated) > 0`, in whole days.
@@ -57,14 +57,15 @@ Power BI imports the views from `queries.sql` (Part 9). The main fact view `v_sa
 ```
 ├── queries.sql          # table setup, 8 analysis queries, views used by Power BI
 ├── olist_excel_analysis.xlsx
-├── olist_dashboard.pbix
-└── images/              # dashboard screenshots
+├── page1_overview.png   # dashboard screenshots
+├── page2_delivery.png
+└── page3_state.png
 ```
 
 ## How to run
 1. Download the dataset from Kaggle (Olist Brazilian E-Commerce, 8 CSV files; the geolocation file is not used).
 2. In MySQL run `SET GLOBAL local_infile = 1;`, change the file paths in `queries.sql` (Part 0), and run it top to bottom. The CSV dates are in DD-MM-YYYY format, so they are loaded as text first and converted with `STR_TO_DATE`.
-3. Open the `.pbix` file and point the MySQL connection to your `olist_project` database.
+3. In Power BI Desktop, connect to your `olist_project` MySQL database and import the views from Part 9 of `queries.sql`.
 
 ## Author
 Pranav Kumbhalwar · [LinkedIn](https://www.linkedin.com/in/pranav-kumbhalwar-937aaa3b1) · [GitHub](https://github.com/pranavkumbhalwar2007)
